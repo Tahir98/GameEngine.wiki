@@ -1,4 +1,4 @@
-This a small game engine project that capable of:
+This is a small game engine project that capable of:
 * Batch rendering
 
 ![](https://github.com/Tahir98/GameEngine/blob/master/ScreenShots/FlappyBird.png)
